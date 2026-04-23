@@ -11,19 +11,16 @@ class Administrateur extends Utilisateur
         parent::__construct($id, $nom, $email, $login, $motDePasse);
     }
 
-    // ── Partie 3 : supprimerUtilisateur ──────────────
     public function supprimerUtilisateur(Utilisateur $u): void
     {
         echo "⚠ {$this->getNom()} a supprimé l'utilisateur : {$u->getNom()}\n";
     }
 
-    // ── Partie 5 : afficherRole ───────────────────────
     public function afficherRole(): void
     {
         echo "Rôle : Administrateur\n";
     }
 
-    // ── Partie 7 : afficher (interface Affichable) ───
     public function afficher(): void
     {
         echo "=== ADMINISTRATEUR ===\n";
